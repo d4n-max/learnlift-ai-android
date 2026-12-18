@@ -1,6 +1,6 @@
 # LearnLift AI
 
-Privacy-conscious Android study companion: guided onboarding, daily sessions, flashcards and adaptive quizzes for English, job interviews and IT/QA interviews. No account; progress lives on the device. In closed testing, not publicly launched. Package `com.learnliftai.app`, version 0.3.4 (versionCode 14).
+Privacy-conscious Android study companion: guided onboarding, daily sessions, flashcards and adaptive quizzes for English, job interviews and IT/QA interviews. No account; progress lives on the device. In closed testing, not publicly launched. Package `com.learnliftai.app`, version 0.3.4 (versionCode 15).
 
 `README.md` is the overview. `docs/` has specs and QA evidence (AI_*, BILLING_QA_CHECKLIST, CLOSED_TESTING_PLAN, DATA_SAFETY_*, DECISIONS, BUG_BACKLOG). `docs/CODEX_INSTRUCTIONS.md` held Codex rules: still valid where they don't conflict with this file.
 

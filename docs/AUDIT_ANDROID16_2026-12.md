@@ -3,7 +3,7 @@
 ## Play policy: "App must target Android 16 (API level 36)"
 - Codul e deja conform: `compileSdk = 36`, `targetSdk = 36` (commit d8dd42b, 5 Sep 2026), versionCode 14 / 0.3.4.
 - Mesajul din Play spune că "highest non-compliant target API level is 35": deci în Play Console există încă un **bundle activ** (de regulă pe Production, sau pe un track de testare) construit înainte de d8dd42b.
-- Fix: urcă build-ul cu targetSdk 36 (versionCode 14 sau mai mare) pe **Production** (după closed testing) și asigură-te că niciun track activ nu mai servește bundle-ul vechi cu API 35. După rollout Play trimite confirmarea.
+- Fix: urcă build-ul cu targetSdk 36 (versionCode 15; 14 e deja folosit în Play) pe **Production** (după closed testing) și asigură-te că niciun track activ nu mai servește bundle-ul vechi cu API 35. După rollout Play trimite confirmarea.
 - Necesită go-ahead explicit de la Daniel (release + Play Console).
 
 ## Schimbări Android 16 verificate în cod
